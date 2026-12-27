@@ -1,0 +1,19 @@
+:root {
+  --v-paper: #f7f3eb;
+  --v-ivory: #f3efe8;
+  --v-ink: #3f3b36;
+  --v-muted: #736d65;
+  --v-terracotta: #c86d51;
+  --v-rule: #dcd5c9;
+  --v-serif: "Playfair Display", "Newsreader", "Times New Roman", serif;
+  --v-sans: Inter, "Helvetica Neue", "Segoe UI", sans-serif;
+  --v-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --v-on-ink: #f7f3eb;
+  --v-on-accent: #fffaf6;
+  --v-focus: #c86d51;
+
+  /* Layout */
+  --v-container: 1360px; /* content width on desktop (>= 981px) */
+  --v-container-wide: 1440px; /* content width on wide screens (>= 1800px) */
+  --v-gutter: 48px; /* minimum side padding on desktop */
+}

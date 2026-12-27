@@ -1,0 +1,269 @@
+/* Drafting Studio component sheet — square/pill controls, fields, badges, icons. */
+
+.v-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--v-ink);
+  text-decoration: none;
+  font: 500 14px/1 var(--v-sans);
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  appearance: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.v-btn--pill {
+  border-radius: 999px;
+  padding-inline: 20px;
+}
+
+.v-btn--primary {
+  background: var(--v-ink);
+  border-color: var(--v-ink);
+  color: var(--v-on-ink);
+}
+
+.v-btn--primary:hover {
+  background: #2f2c28;
+  border-color: #2f2c28;
+}
+
+.v-btn--secondary {
+  background: transparent;
+  border-color: var(--v-ink);
+  color: var(--v-ink);
+}
+
+.v-btn--secondary:hover {
+  background: rgba(63, 59, 54, 0.06);
+}
+
+.v-btn--accent {
+  background: var(--v-terracotta);
+  border-color: var(--v-terracotta);
+  color: var(--v-on-accent);
+}
+
+.v-btn--accent:hover {
+  background: #b45d43;
+  border-color: #b45d43;
+}
+
+.v-btn--ghost {
+  background: transparent;
+  border-color: var(--v-terracotta);
+  color: var(--v-terracotta);
+}
+
+.v-btn--ghost:hover {
+  background: rgba(200, 109, 81, 0.08);
+}
+
+.v-btn:focus-visible {
+  outline: 2px solid var(--v-focus);
+  outline-offset: 3px;
+}
+
+.v-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.v-segmented {
+  display: inline-flex;
+  align-items: stretch;
+  padding: 3px;
+  border: 1px solid var(--v-rule);
+  border-radius: 999px;
+  background: var(--v-ivory);
+}
+
+.v-segmented__btn,
+.v-segmented .dock-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--v-ink);
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font: 500 13px/1 var(--v-sans);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.v-segmented__btn:hover,
+.v-segmented .dock-btn:hover {
+  color: var(--v-ink);
+}
+
+.v-segmented__btn.is-active,
+.v-segmented__btn.on,
+.v-segmented .dock-btn.on,
+.v-segmented .on {
+  background: var(--v-terracotta);
+  color: var(--v-on-accent);
+}
+
+.v-segmented__btn:focus-visible,
+.v-segmented .dock-btn:focus-visible {
+  outline: 2px solid var(--v-focus);
+  outline-offset: 2px;
+}
+
+.v-field {
+  display: grid;
+  gap: 6px;
+}
+
+.v-field__label,
+.v-label {
+  color: var(--v-muted);
+  font: 500 10px/1.2 var(--v-mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.v-input,
+.v-field input,
+.v-field textarea,
+.v-field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--v-rule);
+  border-radius: 0;
+  background: var(--v-paper);
+  color: var(--v-ink);
+  font: 400 14px/1.4 var(--v-sans);
+}
+
+.v-field textarea,
+textarea.v-input {
+  min-height: 108px;
+  resize: vertical;
+}
+
+.v-input:focus,
+.v-field input:focus,
+.v-field textarea:focus,
+.v-field select:focus {
+  outline: 2px solid rgba(200, 109, 81, 0.35);
+  outline-offset: 1px;
+  border-color: var(--v-terracotta);
+}
+
+.v-input-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+  border: 1px solid var(--v-rule);
+  background: var(--v-paper);
+}
+
+.v-input-wrap .v-input,
+.v-input-wrap input {
+  border: 0;
+  min-height: 40px;
+  font-family: var(--v-mono);
+}
+
+.v-input-wrap .v-input:focus,
+.v-input-wrap input:focus {
+  outline: none;
+}
+
+.v-input-suffix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border-left: 1px solid var(--v-rule);
+  color: var(--v-muted);
+  font: 500 12px/1 var(--v-mono);
+  background: var(--v-ivory);
+}
+
+.v-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--v-rule);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--v-ink);
+  font: 500 10px/1 var(--v-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.v-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  overflow: visible;
+  fill: none;
+  stroke: var(--v-ink);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.v-wordmark {
+  font-family: var(--v-serif);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--v-ink);
+}
+
+.v-account {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.v-account .v-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.v-user-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 10px 0 4px;
+  border: 1px solid var(--v-rule);
+  background: var(--v-ivory);
+  color: var(--v-ink);
+}
+
+.v-user-pill__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: var(--v-ink);
+  color: var(--v-on-ink);
+  font: 500 12px/1 var(--v-sans);
+}
+
+.v-user-pill__name {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 500 13px/1 var(--v-sans);
+}

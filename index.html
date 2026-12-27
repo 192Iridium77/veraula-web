@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Veraula — True to scale.</title>
+  <meta name="description" content="True to scale. A true-to-scale 3D point-cloud and floor-plan electrical and wiring CAD workspace for Australian electricians and builders." />
+  <link rel="canonical" href="https://veraula.com.au/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Veraula" />
+  <meta property="og:title" content="Veraula — True to scale." />
+  <meta property="og:description" content="True-to-scale 3D point-cloud and floor-plan electrical and wiring CAD for Australian electricians and builders." />
+  <meta property="og:url" content="https://veraula.com.au/" />
+  <meta property="og:image" content="https://veraula.com.au/assets/hero-cutaway.jpg" />
+  <meta property="og:locale" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#f7f3eb" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/tokens.css" />
+  <link rel="stylesheet" href="/components.css" />
+  <link rel="stylesheet" href="/landing.css" />
+  <link rel="stylesheet" href="/marketing.css" />
+</head>
+<body>
+  <div class="above-fold">
+  <header class="site-nav">
+    <a class="v-wordmark" href="/">Veraula</a>
+    <nav aria-label="Primary">
+      <a href="#workspace">Workspace</a>
+      <a href="#symbols">Symbols</a>
+      <a href="#how">How it works</a>
+      <a class="nav-request" href="#request">Request a Scan <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Architecture / Reality / In your hands</p>
+        <h1>True to scale.</h1>
+        <p class="lede">Real spaces, precisely captured. Explore, measure and experience any building in 3D — at true scale.</p>
+        <div class="cta-row">
+          <a class="v-btn v-btn--accent" href="#request">Request a Scan <span aria-hidden="true">→</span></a>
+          <a class="v-btn v-btn--secondary" href="#workspace">See the workspace <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img
+          src="/assets/hero-cutaway.jpg"
+          width="648"
+          height="450"
+          alt="Cutaway two-storey architectural house showing the bedroom, bathroom, living, dining and kitchen spaces"
+        />
+      </figure>
+    </section>
+
+    <section class="how" id="how">
+      <ol class="steps">
+        <li>
+          <svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-lidar"/></svg>
+          <div class="step-copy">
+            <span class="step-num">01</span>
+            <h2>Scan</h2>
+            <p>We capture your space with precision using advanced 3D scanning technology.</p>
+          </div>
+        </li>
+        <li>
+          <svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-cube"/></svg>
+          <div class="step-copy">
+            <span class="step-num">02</span>
+            <h2>Generate</h2>
+            <p>Our system builds a true-to-scale digital twin, with real dimensions and accurate geometry.</p>
+          </div>
+        </li>
+        <li>
+          <svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-laptop"/></svg>
+          <div class="step-copy">
+            <span class="step-num">03</span>
+            <h2>Deliver</h2>
+            <p>Access your 3D model in the live viewer — anywhere, anytime, on any device.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </div>
+
+  <main>
+    <section class="feature" id="workspace">
+      <div class="feature-copy">
+        <p class="eyebrow">Electrical &amp; wiring CAD</p>
+        <h2>One measured house for the electrical plan.</h2>
+        <p>Veraula is a true-to-scale 3D point-cloud and floor-plan workspace for Australian electricians and builders. Walls, floors, ceilings and openings stay in metres, so a tape check on site matches the model.</p>
+        <ul class="feature-list">
+          <li><span class="v-badge">Point cloud</span><span>Inspect the scanned space in 3D, with a metric grid and two-click measurement.</span></li>
+          <li><span class="v-badge">Floor plan</span><span>Work floor by floor, with ceilings hidden for a dollhouse cut-away.</span></li>
+          <li><span class="v-badge">Circuits</span><span>Map house wire runs and circuits across walls, ceilings and rooms, with live run lengths and a cable schedule in metres.</span></li>
+        </ul>
+      </div>
+      <div class="sheet" aria-label="Drafting studio component sheet">
+        <p class="sheet-title">Veraula / Component sheet / 02</p>
+        <div class="sheet-row">
+          <span class="v-btn v-btn--primary">Primary</span>
+          <span class="v-btn v-btn--secondary">Secondary</span>
+          <span class="v-btn v-btn--accent">Accent</span>
+          <span class="v-btn v-btn--ghost">Ghost</span>
+        </div>
+        <div class="sheet-row">
+          <div class="v-segmented" role="presentation">
+            <span class="v-segmented__btn is-active">Floor 1</span>
+            <span class="v-segmented__btn">Floor 2</span>
+            <span class="v-segmented__btn">Symbols</span>
+          </div>
+        </div>
+        <div class="sheet-row sheet-fields">
+          <label class="v-field">
+            <span class="v-field__label">Run length</span>
+            <span class="v-input-wrap"><input class="v-input" value="4.20" readonly tabindex="-1" /><span class="v-input-suffix">m</span></span>
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Cable</span>
+            <span class="v-input-wrap"><input class="v-input" value="2.5" readonly tabindex="-1" /><span class="v-input-suffix">mm²</span></span>
+          </label>
+        </div>
+        <div class="sheet-row">
+          <span class="v-badge">01 Scan</span>
+          <span class="v-badge">1:50</span>
+          <span class="v-badge">Rev A</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature feature--tools" id="tools">
+      <div class="feature-copy">
+        <p class="eyebrow">Tool-first, like Miro</p>
+        <h2>Pick a tool. Drag it onto the plan.</h2>
+        <p>Creating wires and placing electrical points works from an explicit toolset, the way a canvas tool does. Choose Select, Place electrical point or Route wire, then drag symbols from the palette straight onto the floor plan or the 3D surfaces, and drag-route wires to connect them.</p>
+      </div>
+      <ol class="tool-rail" aria-label="Workspace tools">
+        <li><span class="step-num">01</span><strong>Select</strong><span>Move and edit what is already placed.</span></li>
+        <li><span class="step-num">02</span><strong>Place electrical point</strong><span>Drag a symbol from the palette onto the plan or model.</span></li>
+        <li><span class="step-num">03</span><strong>Route wire</strong><span>Drag-route and connect runs between fittings, like Miro.</span></li>
+      </ol>
+    </section>
+
+    <section class="feature" id="symbols">
+      <div class="feature-copy">
+        <p class="eyebrow">Sparky-first symbols</p>
+        <h2>Australian electrical symbols, drawn for the drafting sheet.</h2>
+        <p>Power points, switches, lights, the switchboard, circuits, RCDs and smoke alarms, based on AS/NZS 1102 and IEC 60617 and rendered in Veraula's drafting linework for 2D diagrams and 3D overlays.</p>
+      </div>
+      <ul class="symbol-grid">
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-outlet"/></svg><span>Outlet</span></li>
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-light"/></svg><span>Light</span></li>
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-door"/></svg><span>Door swing</span></li>
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-window"/></svg><span>Window</span></li>
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-ruler"/></svg><span>Measure</span></li>
+        <li><svg class="v-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="/icons.svg#icon-lidar"/></svg><span>LiDAR</span></li>
+      </ul>
+    </section>
+
+    <section class="request" id="request">
+      <div class="request-copy">
+        <p class="eyebrow">Request a Scan</p>
+        <h2>Book a capture of the property.</h2>
+        <p>Tell us where the house is. We will follow up to arrange an on-site LiDAR scan and a true-to-scale model.</p>
+      </div>
+      <div class="request-panel">
+        <form id="scan-form" class="scan-form">
+          <label class="v-field">
+            <span class="v-field__label">Name</span>
+            <input class="v-input" type="text" name="name" autocomplete="name" maxlength="200" required />
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Email</span>
+            <input class="v-input" type="email" name="email" autocomplete="email" maxlength="200" required />
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Phone <span class="optional">optional</span></span>
+            <input class="v-input" type="tel" name="phone" autocomplete="tel" maxlength="200" />
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Property Address</span>
+            <input class="v-input" type="text" name="address" autocomplete="street-address" maxlength="200" required />
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Preferred Date <span class="optional">optional</span></span>
+            <input class="v-input" type="date" name="preferred_date" maxlength="200" />
+          </label>
+          <label class="v-field">
+            <span class="v-field__label">Notes</span>
+            <textarea class="v-input" name="notes" rows="4" maxlength="2000" placeholder="Access, storeys, or anything we should know."></textarea>
+          </label>
+          <p class="scan-note">Sending opens a prepared email to <a href="mailto:matt.martin0108@gmail.com">matt.martin0108@gmail.com</a> with these details.</p>
+          <button class="v-btn v-btn--accent" type="submit">Send request</button>
+        </form>
+        <div id="scan-confirm" class="scan-confirm" hidden tabindex="-1">
+          <p class="eyebrow">Almost done</p>
+          <h3>Your email app should now be open.</h3>
+          <p>Send the prepared message and we will follow up to arrange the on-site capture. If nothing opened, email <a href="mailto:matt.martin0108@gmail.com">matt.martin0108@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Veraula — True to scale.</p>
+    <a href="#symbols">Symbols</a>
+    <a href="#workspace">Workspace</a>
+  </footer>
+
+  <script src="/landing.js"></script>
+</body>
+</html>

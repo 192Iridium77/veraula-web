@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#3f3b36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="icon-lidar" viewBox="0 0 48 48">
+    <rect x="18.2" y="6.2" width="11.6" height="8.4" rx="0.8"/>
+    <path d="M24 14.6v3.4"/>
+    <path d="M17.4 18h13.2"/>
+    <path d="M24 18 14.6 40.2"/>
+    <path d="M24 18 33.4 40.2"/>
+    <path d="M24 18v22.2"/>
+    <path d="M12.4 40.2h23.2"/>
+    <path d="M32.2 8.4c2.2.6 3.8 2.1 4.6 4.2"/>
+    <path d="M33.4 5.8c3.2.9 5.5 3.1 6.6 6.2"/>
+  </symbol>
+  <symbol id="icon-cube" viewBox="0 0 48 48">
+    <path d="M24 6.4 39.2 15v17.2L24 41.6 8.8 32.2V15L24 6.4Z"/>
+    <path d="M24 6.4v17.4"/>
+    <path d="M8.8 15 24 23.8 39.2 15"/>
+    <path d="M24 23.8v17.8"/>
+  </symbol>
+  <symbol id="icon-laptop" viewBox="0 0 48 48">
+    <rect x="8.4" y="7.6" width="31.2" height="21.2" rx="1"/>
+    <path d="M5.2 31.6h37.6l-2.8 6.2H8L5.2 31.6Z"/>
+    <path d="M20.4 34.8h7.2"/>
+    <path d="M24 12.4 31.2 16.2v6.8L24 26.8l-7.2-3.8v-6.8L24 12.4Z"/>
+    <path d="M24 12.4v6.8"/>
+    <path d="M16.8 16.2 24 19.2l7.2-3"/>
+    <path d="M24 19.2v7.6"/>
+  </symbol>
+  <symbol id="icon-door" viewBox="0 0 48 48">
+    <path d="M12.4 39.2V12.6h4.6"/>
+    <path d="M12.4 12.6c13.2 0 23.4 10.8 23.4 26.6"/>
+    <path d="M12.4 39.2h6.2"/>
+    <path d="M35.8 39.2h-5"/>
+  </symbol>
+  <symbol id="icon-window" viewBox="0 0 48 48">
+    <rect x="9.4" y="12.2" width="29.2" height="23.6"/>
+    <path d="M24 12.2v23.6"/>
+    <path d="M9.4 24h29.2"/>
+  </symbol>
+  <symbol id="icon-outlet" viewBox="0 0 48 48">
+    <rect x="12.6" y="9.2" width="22.8" height="29.6" rx="1.6"/>
+    <path d="M19.6 17.8v5.2"/>
+    <path d="M28.4 17.8v5.2"/>
+    <circle cx="24" cy="30.4" r="2.2"/>
+  </symbol>
+  <symbol id="icon-light" viewBox="0 0 48 48">
+    <path d="M24 6.4v4.6"/>
+    <path d="M13.6 21.4c0-5.8 4.6-10.4 10.4-10.4s10.4 4.6 10.4 10.4H13.6Z"/>
+    <path d="M19.8 25.6h8.4"/>
+    <path d="M21.6 29.6h4.8"/>
+    <path d="M24 32.8v3.4"/>
+  </symbol>
+  <symbol id="icon-tap" viewBox="0 0 48 48">
+    <path d="M12.2 18.4h14.2c3.8 0 6.8 2.6 6.8 6.2v2.4"/>
+    <path d="M12.2 18.4v-4.2h7.8"/>
+    <path d="M20 10.8v7.2"/>
+    <path d="M33.2 30.2c0 2.4-1.8 4.2-4 4.2"/>
+    <path d="M29.2 37.4c1.2 2 .6 3.8-1 4.6"/>
+  </symbol>
+  <symbol id="icon-drain" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="13.6"/>
+    <circle cx="24" cy="24" r="2.8"/>
+    <circle cx="24" cy="15.4" r="1.5"/>
+    <circle cx="24" cy="32.6" r="1.5"/>
+    <circle cx="15.4" cy="24" r="1.5"/>
+    <circle cx="32.6" cy="24" r="1.5"/>
+    <circle cx="18" cy="18" r="1.5"/>
+    <circle cx="30" cy="18" r="1.5"/>
+    <circle cx="18" cy="30" r="1.5"/>
+    <circle cx="30" cy="30" r="1.5"/>
+  </symbol>
+  <symbol id="icon-hvac" viewBox="0 0 48 48">
+    <rect x="9.2" y="13.6" width="29.6" height="20.8"/>
+    <path d="M13.6 19.2h20.8"/>
+    <path d="M13.6 24h20.8"/>
+    <path d="M13.6 28.8h20.8"/>
+  </symbol>
+  <symbol id="icon-ruler" viewBox="0 0 48 48">
+    <path d="M9.2 34.2 34.2 9.2l4.4 4.4L13.6 38.6 9.2 34.2Z"/>
+    <path d="M15.2 29.6 17.8 32.2"/>
+    <path d="M18.8 26 22 29.2"/>
+    <path d="M22.4 22.4 25 25"/>
+    <path d="M26 18.8 29.2 22"/>
+    <path d="M29.6 15.2 32.2 17.8"/>
+  </symbol>
+  <symbol id="sym-gpo-single" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M16 34a8 8 0 0 1 16 0"/><path d="M24 26V12"/><path d="M20.5 18.5 27.5 14"/>
+  </symbol>
+  <symbol id="sym-gpo-double" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M14 34a10 10 0 0 1 20 0"/><path d="M18 34a6 6 0 0 1 12 0"/><path d="M24 24V12"/><path d="M20.5 18.5 27.5 14"/>
+  </symbol>
+  <symbol id="sym-gpo-weatherproof" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M16 34a8 8 0 0 1 16 0"/><path d="M24 26V12"/><rect x="29.2" y="10.4" width="11.2" height="7.2"/>
+    <text x="34.8" y="15.8" text-anchor="middle" font-size="5.2" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">WP</text>
+  </symbol>
+  <symbol id="sym-outlet-dedicated" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M16 34a8 8 0 0 1 16 0"/><path d="M24 26V14"/>
+    <text x="24" y="12.2" text-anchor="middle" font-size="5.4" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">OV</text>
+  </symbol>
+  <symbol id="sym-gpo-usb" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M16 34a8 8 0 0 1 16 0"/><path d="M24 26V12"/><path d="M20.5 18.5 27.5 14"/>
+    <text x="35.6" y="16.4" text-anchor="middle" font-size="4.6" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">USB</text>
+  </symbol>
+  <symbol id="sym-switch-1way" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/>
+  </symbol>
+  <symbol id="sym-switch-2way" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/><path d="M31.2 16.4 36.4 18.8"/>
+  </symbol>
+  <symbol id="sym-switch-intermediate" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/><path d="M31.2 16.4 36.4 18.8"/><path d="M28.4 13.6 30.6 8.8"/>
+  </symbol>
+  <symbol id="sym-switch-dimmer" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/><path d="M28.2 20.2 34.8 20.2 34.8 13.6Z"/>
+  </symbol>
+  <symbol id="sym-fan-speed" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/><circle cx="33.4" cy="28.6" r="5"/><path d="M33.4 25.4v3.2l2.4 1.4"/>
+  </symbol>
+  <symbol id="sym-switch-isolator" viewBox="0 0 48 48">
+    <circle cx="18" cy="30" r="5.2"/><path d="M21.8 26.4 34.6 13.2"/><path d="M26.4 22.6 28.8 25"/><path d="M29.6 19.4 32 21.8"/>
+  </symbol>
+  <symbol id="sym-light-downlight" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="9.2"/><path d="M18.2 18.2 29.8 29.8"/><path d="M29.8 18.2 18.2 29.8"/>
+    <text x="36.8" y="14.4" text-anchor="middle" font-size="5" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">DL</text>
+  </symbol>
+  <symbol id="sym-light-batten" viewBox="0 0 48 48">
+    <path d="M10 24h28"/><path d="M10 20.4v7.2"/><path d="M38 20.4v7.2"/>
+  </symbol>
+  <symbol id="sym-light-pendant" viewBox="0 0 48 48">
+    <path d="M24 8v8"/><path d="M16 16h16"/><path d="M18.4 16c0 7.2 2.4 12.4 5.6 12.4S29.6 23.2 29.6 16"/><path d="M20.4 32.4h7.2"/>
+  </symbol>
+  <symbol id="sym-light-sconce" viewBox="0 0 48 48">
+    <path d="M10 12v24"/><path d="M10 24h10"/><circle cx="28" cy="24" r="7.2"/><path d="M23.4 19.4 32.6 28.6"/><path d="M32.6 19.4 23.4 28.6"/>
+  </symbol>
+  <symbol id="sym-light-exhaust-ixl" viewBox="0 0 48 48">
+    <rect x="10" y="14" width="28" height="20"/><circle cx="19.2" cy="24" r="4.4"/><circle cx="28.8" cy="24" r="4.4"/><path d="M19.2 24h9.6"/><path d="M16.4 18.2 22 29.8"/>
+  </symbol>
+  <symbol id="sym-light-flood-sensor" viewBox="0 0 48 48">
+    <path d="M16 14h8v20h-8z"/><path d="M24 18 36 12"/><path d="M24 30 36 36"/><path d="M24 24h12"/>
+    <text x="38.4" y="16" font-size="4.8" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">PIR</text>
+  </symbol>
+  <symbol id="sym-board-msb" viewBox="0 0 48 48">
+    <rect x="12" y="18" width="24" height="14"/><path d="M16 18V10"/><path d="M21 18V10"/><path d="M27 18V10"/><path d="M32 18V10"/><path d="M24 32v6"/>
+    <text x="24" y="27.4" text-anchor="middle" font-size="5" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">MSB</text>
+  </symbol>
+  <symbol id="sym-board-db" viewBox="0 0 48 48">
+    <rect x="12" y="18" width="24" height="14"/><path d="M12 25h24"/><path d="M16 18V12"/><path d="M24 18V12"/><path d="M32 18V12"/><path d="M24 32v6"/>
+    <text x="24" y="23.2" text-anchor="middle" font-size="4.6" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">DB</text>
+  </symbol>
+  <symbol id="sym-protect-rcd" viewBox="0 0 48 48">
+    <rect x="14" y="12" width="20" height="24"/><path d="M18 20h12"/><path d="M18 28h12"/><circle cx="24" cy="24" r="3.2"/>
+    <text x="24" y="41.2" text-anchor="middle" font-size="4.8" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">RCD</text>
+  </symbol>
+  <symbol id="sym-protect-mcb" viewBox="0 0 48 48">
+    <path d="M24 8v10"/><path d="M24 18 32 30"/><path d="M24 30v10"/><path d="M20 34h8"/>
+  </symbol>
+  <symbol id="sym-meter-smart-nbn" viewBox="0 0 48 48">
+    <rect x="8" y="12" width="18" height="24"/>
+    <text x="17" y="26.4" text-anchor="middle" font-size="5.2" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">Wh</text>
+    <rect x="28" y="16" width="12" height="16"/>
+    <text x="34" y="26.2" text-anchor="middle" font-size="4.2" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">NTD</text>
+  </symbol>
+  <symbol id="sym-alarm-smoke" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="11"/>
+    <text x="24" y="27.4" text-anchor="middle" font-size="12" font-family="Inter, sans-serif" fill="#3f3b36" stroke="none">S</text>
+  </symbol>
+  <symbol id="sym-data-rj45" viewBox="0 0 48 48">
+    <path d="M8 34h32"/><path d="M16 34a8 8 0 0 1 16 0"/><path d="M24 26V14"/>
+    <text x="35.4" y="16.2" text-anchor="middle" font-size="5.2" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">D</text>
+  </symbol>
+  <symbol id="sym-tv-coax" viewBox="0 0 48 48">
+    <circle cx="22" cy="24" r="8"/><path d="M22 16V8"/><path d="M22 32v8"/><path d="M14 24H8"/>
+    <text x="36.2" y="18" text-anchor="middle" font-size="5" font-family="JetBrains Mono, ui-monospace, monospace" fill="#3f3b36" stroke="none">TV</text>
+  </symbol>
+  <symbol id="sym-fan-sweep" viewBox="0 0 48 48">
+    <rect x="14" y="14" width="20" height="20"/><circle cx="20.4" cy="24" r="4.2"/><circle cx="27.6" cy="24" r="4.2"/><path d="M24 8v6"/><path d="M18 40h12"/>
+  </symbol>
+</svg>
