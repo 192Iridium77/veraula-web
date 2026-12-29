@@ -45,6 +45,8 @@
 
 .feature-list .v-badge { justify-self: start; }
 
+.feature-cta { margin: 28px 0 0; }
+
 .sheet {
   position: relative;
   background-color: var(--v-ivory);

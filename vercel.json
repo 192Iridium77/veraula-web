@@ -1,6 +1,10 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    { "source": "/app", "destination": "/app.html" },
+    { "source": "/symbols", "destination": "/symbols.html" }
+  ],
   "redirects": [
     {
       "source": "/:path*",

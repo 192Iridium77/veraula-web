@@ -1,0 +1,292 @@
+[
+  {
+    "discipline": "architect",
+    "id": "577fc4d8-2812-4568-8d7d-80b26ec3e431",
+    "kind": "opening",
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "position": [
+      0.8642945159545083,
+      -6.5456941914937445,
+      -0.5500000119209307
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "6966c8e3-d5a1-4e64-9f75-3c7923016655",
+    "kind": "opening",
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "position": [
+      -4.349999904632568,
+      -2.2087394868139256,
+      4.039025015098143
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "f083ee05-8a13-4793-99d5-96010a8000ee",
+    "kind": "opening",
+    "normal": [
+      0,
+      -1,
+      0
+    ],
+    "position": [
+      -4.041567494216891,
+      -6.499999999999998,
+      5.131565451982995
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "009c811e-fccd-41cc-afc4-e44fec4b906f",
+    "kind": "opening",
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "position": [
+      1.093596999284978,
+      -0.06522164558261778,
+      3.75
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "e77aca22-4b88-4259-8146-591943fc07ad",
+    "kind": "opening",
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "position": [
+      -2.3070073613372184,
+      -9.98545082330481,
+      3.7900002002716064
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "76329bc9-e53d-421a-a17c-22b3aeb13522",
+    "kind": "opening",
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "position": [
+      2.4279467630303024,
+      -0.5273297349102197,
+      3.710000276565552
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "b6ef10d9-7156-410b-be8c-08ade7597bda",
+    "kind": "opening",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      2.1459344536645575,
+      -6.460000038146969,
+      4.13911908508663
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "7bc5c083-101c-433d-a093-ec8787a87c35",
+    "kind": "opening",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      -5.088523064590289,
+      -6.460000038146971,
+      5.064273906549691
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "25f16af6-2dfc-4115-9300-f78419dff170",
+    "kind": "opening",
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "position": [
+      -4.0436294362051335,
+      -1.7823511975263546,
+      -0.5400000810623169
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "46263ef5-8f09-4b00-9484-1a10654e5d6e",
+    "kind": "opening",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      0.5698712872413747,
+      -1.409999966621399,
+      2.6792941756588036
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "9ae4a199-064b-4cb0-a18d-04e1c89fc016",
+    "kind": "opening",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      -4.3255927226077215,
+      -6.460000038146973,
+      4.561883468455753
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "1d6061ba-efc4-4697-93e4-05cd1d6b9693",
+    "kind": "opening",
+    "normal": [
+      -1,
+      0,
+      0
+    ],
+    "position": [
+      2.4600000381469727,
+      -3.124924686682719,
+      5.230728865570591
+    ]
+  },
+  {
+    "discipline": "architect",
+    "id": "4a8e7da2-92e8-40d9-aff2-16c44a3a2243",
+    "kind": "opening",
+    "normal": [
+      0,
+      -1,
+      0
+    ],
+    "position": [
+      -4.0836765967671385,
+      0.21000000834465027,
+      6.536784933229999
+    ]
+  },
+  {
+    "discipline": "electrician",
+    "heightMm": 300,
+    "id": "28616166-fb8f-4cf2-a96a-5b51eba8e473",
+    "kind": "gpo-single",
+    "mount": "wall",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      -2.244458002259613,
+      -6.430000038146972,
+      4.0500002
+    ],
+    "storey": 2,
+    "symbolId": "gpo-single"
+  },
+  {
+    "discipline": "electrician",
+    "heightMm": 1100,
+    "id": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b201",
+    "kind": "switch-1way",
+    "mount": "wall",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "position": [
+      -1.7,
+      -6.4,
+      4.85
+    ],
+    "storey": 2,
+    "symbolId": "switch-1way"
+  },
+  {
+    "discipline": "electrician",
+    "heightMm": 300,
+    "id": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b202",
+    "kind": "gpo-double",
+    "mount": "wall",
+    "normal": [
+      -1,
+      0,
+      0
+    ],
+    "position": [
+      2.37,
+      -3.2,
+      4.05
+    ],
+    "storey": 2,
+    "symbolId": "gpo-double"
+  },
+  {
+    "discipline": "electrician",
+    "heightMm": 1400,
+    "id": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b203",
+    "kind": "board-db",
+    "mount": "wall",
+    "normal": [
+      1,
+      0,
+      0
+    ],
+    "position": [
+      -4.27,
+      -2.0,
+      5.15
+    ],
+    "storey": 2,
+    "symbolId": "board-db"
+  },
+  {
+    "discipline": "electrician",
+    "heightMm": null,
+    "id": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b204",
+    "kind": "light-downlight",
+    "mount": "ceiling",
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "position": [
+      -2.0,
+      -4.5,
+      8.28
+    ],
+    "storey": 2,
+    "symbolId": "light-downlight"
+  }
+]

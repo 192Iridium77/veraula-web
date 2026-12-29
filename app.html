@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Veraula — True to scale.</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/tokens.css" />
+  <link rel="stylesheet" href="/components.css" />
+  <link rel="stylesheet" href="/style.css" />
+  <script>window.VERAULA_STATIC_DEMO = true;</script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three.module.js"
+      }
+    }
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <aside class="tool-rail" id="tool-rail" aria-label="Canvas tools">
+    <button type="button" class="tool-btn is-active" data-tool="select" aria-pressed="true" title="Select (V)">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-select"/></svg>
+      <span>Select</span>
+    </button>
+    <button type="button" class="tool-btn" data-tool="pan" aria-pressed="false" title="Pan / Orbit (H or Space-drag)">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-pan"/></svg>
+      <span>Pan</span>
+    </button>
+    <button type="button" class="tool-btn" data-tool="points" aria-pressed="false" title="Electrical points (P)">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-outlet"/></svg>
+      <span>Points</span>
+    </button>
+    <button type="button" class="tool-btn" data-tool="wire" aria-pressed="false" title="Wire routing (R)">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-wire"/></svg>
+      <span>Wire</span>
+    </button>
+    <button type="button" class="tool-btn" data-tool="inspect" aria-pressed="false" title="Measure / Inspect (M)">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-ruler"/></svg>
+      <span>Inspect</span>
+    </button>
+    <button type="button" class="tool-btn" data-tool="ai" aria-pressed="false" title="AI assistant">
+      <svg aria-hidden="true"><use href="/icons.svg#icon-ai"/></svg>
+      <span>AI</span>
+    </button>
+  </aside>
+
+  <a class="home-link" href="/">← Home</a>
+
+  <header class="brand">
+    <a class="v-wordmark" href="/">Veraula</a>
+    <p>True to scale · 3D LiDAR</p>
+  </header>
+
+  <nav class="actions" aria-label="View actions">
+    <div class="v-account" data-account></div>
+    <a class="v-btn v-btn--secondary" href="/symbols">Symbols</a>
+    <button type="button" class="v-btn v-btn--secondary" id="reset-view">Reset View</button>
+    <a class="v-btn v-btn--primary" id="export-glb" href="/data/mesh.glb" download="veraula.glb">Export GLB</a>
+  </nav>
+
+  <aside class="palette flyout" id="sparky-palette" hidden aria-label="Electrical symbol palette">
+    <div class="palette-head">
+      <p class="meta-kicker">POINTS</p>
+      <h2>Electrical symbols</h2>
+      <p class="palette-lead">Drag a mark onto the model, or click to arm then click a surface. Save writes JSON for wire mapping.</p>
+    </div>
+    <div class="palette-tools">
+      <button type="button" class="v-btn v-btn--secondary" id="toggle-markers" aria-pressed="true">Markers on</button>
+      <button type="button" class="v-btn v-btn--secondary" id="save-symbols">Save</button>
+      <button type="button" class="v-btn v-btn--secondary" id="load-symbols">Load</button>
+    </div>
+    <div class="v-field palette-search">
+      <label class="v-field__label" for="palette-search">Search</label>
+      <input class="v-input" id="palette-search" type="search" maxlength="80" placeholder="GPO, switch, light…" />
+    </div>
+    <div class="palette-cats" id="palette-cats" role="tablist" aria-label="Symbol categories"></div>
+    <div class="palette-list" id="palette-list"></div>
+    <div class="palette-inspect" id="palette-inspect">
+      <p class="meta-kicker">INSPECT</p>
+      <p class="palette-empty" id="palette-empty">Choose a symbol to inspect its drafting mark, standard, and mounting convention.</p>
+      <div id="palette-detail" hidden>
+        <div class="palette-preview" id="palette-preview"></div>
+        <h3 id="palette-name"></h3>
+        <p class="symbol-id" id="palette-id"></p>
+        <p class="symbol-ref" id="palette-ref"></p>
+        <p class="palette-copy" id="palette-designation"></p>
+        <p class="palette-copy" id="palette-place"></p>
+        <button type="button" class="v-btn v-btn--accent" id="arm-place">Place on model</button>
+      </div>
+    </div>
+    <p class="palette-status" id="palette-status" hidden></p>
+  </aside>
+
+  <aside class="wiring flyout" id="wiring-panel" hidden aria-label="House wiring">
+    <div class="wiring-head">
+      <p class="meta-kicker">WIRE</p>
+      <h2>Circuit routing</h2>
+      <p class="wiring-lead">Select a circuit, then click or drag from one electrical point to another.</p>
+    </div>
+    <div class="wiring-tools">
+      <button type="button" class="v-btn v-btn--secondary" id="toggle-wires" aria-pressed="true">Wires on</button>
+      <button type="button" class="v-btn v-btn--secondary" id="save-wiring">Save</button>
+      <button type="button" class="v-btn v-btn--secondary" id="load-wiring">Load</button>
+    </div>
+    <div class="v-field wiring-field">
+      <label class="v-field__label" for="circuit-select">Circuit</label>
+      <select class="v-input" id="circuit-select"></select>
+    </div>
+    <p class="wiring-live" id="wiring-live">No run in progress</p>
+    <div class="wiring-schedule">
+      <p class="meta-kicker">CABLE SCHEDULE</p>
+      <table class="wiring-table" id="wiring-schedule">
+        <thead>
+          <tr>
+            <th>Circuit</th>
+            <th>Cable</th>
+            <th>Breaker</th>
+            <th>Length</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="wiring-filters" id="circuit-filters"></div>
+    <div class="wiring-route">
+      <p class="v-field__label">Routing</p>
+      <div class="v-segmented" id="routing-mode" role="group" aria-label="Routing mode">
+        <button type="button" class="v-segmented__btn" data-routing="direct">Direct</button>
+        <button type="button" class="v-segmented__btn is-active" data-routing="manhattan">Manhattan</button>
+      </div>
+      <p class="wiring-copy" id="routing-note">Wall drop to the ceiling void, ceiling run, then drop to the fitting.</p>
+    </div>
+    <div class="wiring-tools">
+      <button type="button" class="v-btn v-btn--accent" id="arm-route">Route run</button>
+      <button type="button" class="v-btn v-btn--secondary" id="finish-route">Finish run</button>
+      <button type="button" class="v-btn v-btn--secondary" id="undo-run">Undo</button>
+      <button type="button" class="v-btn v-btn--ghost" id="delete-run">Delete run</button>
+    </div>
+    <div class="wiring-runs" id="wiring-runs"></div>
+    <div class="wiring-create">
+      <div class="v-field">
+        <label class="v-field__label" for="circuit-label">New circuit</label>
+        <input class="v-input" id="circuit-label" type="text" maxlength="80" placeholder="Floor 2 power" />
+      </div>
+      <div class="wiring-create-row">
+        <div class="v-field">
+          <label class="v-field__label" for="circuit-type">Type</label>
+          <select class="v-input" id="circuit-type">
+            <option value="power">Power · 2.5mm2 TPS</option>
+            <option value="lighting">Lighting · 1.5mm2 TPS</option>
+            <option value="dedicated">Dedicated · 4–6mm2 TPS</option>
+            <option value="safety">Safety · smoke/comms</option>
+          </select>
+        </div>
+        <div class="v-field">
+          <label class="v-field__label" for="circuit-breaker">Breaker</label>
+          <select class="v-input" id="circuit-breaker">
+            <option value="10A">10A</option>
+            <option value="16A" selected>16A</option>
+            <option value="20A">20A</option>
+            <option value="32A">32A</option>
+          </select>
+        </div>
+      </div>
+      <button type="button" class="v-btn v-btn--secondary" id="create-circuit">Create circuit</button>
+    </div>
+    <p class="wiring-status" id="wiring-status" hidden></p>
+  </aside>
+
+  <aside class="inspect-panel flyout" id="inspect-panel" hidden aria-label="Measure and inspect">
+    <div class="palette-head">
+      <p class="meta-kicker">INSPECT</p>
+      <h2>Measure</h2>
+      <p class="palette-lead">Click an electrical point or a wire run to read its mark, standard, height, and length.</p>
+    </div>
+    <p class="palette-empty" id="inspect-empty">Nothing selected.</p>
+    <div id="inspect-detail" hidden>
+      <p class="meta-kicker" id="inspect-kind"></p>
+      <h3 id="inspect-name"></h3>
+      <p class="symbol-id" id="inspect-id"></p>
+      <p class="symbol-ref" id="inspect-ref"></p>
+      <p class="palette-copy" id="inspect-height"></p>
+      <p class="palette-copy" id="inspect-length"></p>
+    </div>
+  </aside>
+
+  <aside class="ai-panel flyout" id="ai-panel" hidden aria-label="AI assistant">
+    <div class="palette-head">
+      <p class="meta-kicker">ASSISTANT</p>
+      <h2>AI tools</h2>
+      <p class="palette-lead">Ask in plain language. The assistant uses the same electrical tools and writes through the viewer save path.</p>
+    </div>
+    <div class="ai-transcript" id="ai-transcript" aria-live="polite"></div>
+    <p class="ai-pending" id="ai-pending" hidden>Waiting for the Cursor CLI…</p>
+    <ul class="ai-actions" id="ai-actions" hidden></ul>
+    <form class="ai-form" id="ai-form">
+      <div class="v-field">
+        <label class="v-field__label" for="ai-input">Command</label>
+        <textarea class="v-input" id="ai-input" rows="3" maxlength="4000" placeholder="List the circuits"></textarea>
+      </div>
+      <button type="submit" class="v-btn v-btn--accent" id="ai-send">Send</button>
+    </form>
+    <p class="palette-status" id="ai-status" hidden></p>
+  </aside>
+
+  <div class="drag-ghost" id="drag-ghost" hidden></div>
+
+  <aside class="meta" aria-label="Scan metadata">
+    <div class="meta-badges">
+      <span class="v-badge">01 SCAN</span>
+      <span class="v-badge">1:50</span>
+      <span class="v-badge">REV A</span>
+    </div>
+    <p class="meta-kicker">PROJECT</p>
+    <p class="meta-name" id="meta-name">Veraula</p>
+    <p class="meta-place" id="meta-place">True to scale</p>
+    <span class="meta-rule" aria-hidden="true"></span>
+    <p class="meta-scan" id="meta-scan">LiDAR scan</p>
+    <p class="meta-dims" id="meta-dims">Loading scan…</p>
+    <p class="meta-mesh" id="meta-mesh"></p>
+  </aside>
+
+  <div class="dock" id="floor-filter" role="toolbar" aria-label="Floor and cutaway">
+    <div class="v-segmented" role="group" aria-label="Floor">
+      <button type="button" class="dock-btn on" data-floor="all">
+        <span>All Floors</span>
+      </button>
+      <button type="button" class="dock-btn" data-floor="1">
+        <span>Floor 1</span>
+      </button>
+      <button type="button" class="dock-btn" data-floor="2">
+        <span>Floor 2</span>
+      </button>
+    </div>
+    <button type="button" class="dock-btn v-btn v-btn--pill cutaway-toggle on" id="cutaway" aria-pressed="true">
+      <span>Cutaway</span>
+    </button>
+  </div>
+
+  <div id="wall-hint" class="wall-hint" hidden>
+    <span id="wall-hint-text">Wall selected · Press Delete to remove</span>
+    <button type="button" class="v-btn v-btn--ghost" id="undo-delete" hidden>Undo</button>
+  </div>
+
+  <p id="status" class="status" hidden></p>
+  <script type="module" src="/app.js"></script>
+  <script src="/auth.js"></script>
+</body>
+</html>

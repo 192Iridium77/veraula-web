@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Veraula — Electrical symbols</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/tokens.css" />
+  <link rel="stylesheet" href="/components.css" />
+  <link rel="stylesheet" href="/symbols.css" />
+  <script>window.VERAULA_STATIC_DEMO = true;</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <header class="site-nav">
+    <a class="v-wordmark" href="/">Veraula</a>
+    <nav aria-label="Primary">
+      <a href="/app">Viewer</a>
+      <a href="/symbols" aria-current="page">Symbols</a>
+      <a href="/">Home</a>
+      <div class="v-account" data-account></div>
+    </nav>
+  </header>
+
+  <main class="sheet">
+    <header class="sheet-hero">
+      <p class="eyebrow">Sparky · Drafting reference</p>
+      <h1>Electrical symbols</h1>
+      <p class="lede">Australian residential marks for 2D plans and 3D overlays, drawn in the Drafting Studio line. Review this sheet with the house model before wire mapping.</p>
+      <div class="sheet-meta">
+        <span class="v-badge">AS/NZS 1102</span>
+        <span class="v-badge">IEC 60617</span>
+        <span class="v-badge">REV A</span>
+        <span class="v-badge" id="symbol-count">— marks</span>
+      </div>
+      <div class="sheet-actions">
+        <button type="button" class="v-btn v-btn--primary" id="print-sheet">Print sheet</button>
+        <a class="v-btn v-btn--secondary" href="/app">Open viewer</a>
+      </div>
+      <p class="sheet-note">Marks labelled <strong>convention</strong> are Australian trade practice. They are not numbered standard symbols. Mounting heights are placement conventions for review.</p>
+    </header>
+
+    <div id="sheet-body"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Veraula — True to scale.</p>
+    <a href="/app">Viewer</a>
+  </footer>
+
+  <script type="module" src="/symbols.js"></script>
+  <script src="/auth.js"></script>
+</body>
+</html>

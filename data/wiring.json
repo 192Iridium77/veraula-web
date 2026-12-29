@@ -1,0 +1,124 @@
+{
+  "circuits": [
+    {
+      "id": "ckt-f2-power",
+      "label": "Floor 2 power",
+      "type": "power",
+      "cable": "2.5mm2 TPS",
+      "breaker": "16A",
+      "colour": "#8a6d4f"
+    },
+    {
+      "id": "ckt-f2-light",
+      "label": "Floor 2 lighting",
+      "type": "lighting",
+      "cable": "1.5mm2 TPS",
+      "breaker": "10A",
+      "colour": "#c86d51"
+    }
+  ],
+  "runs": [
+    {
+      "id": "run-db-gpo1",
+      "circuitId": "ckt-f2-power",
+      "waypoints": [
+        [
+          -4.27,
+          -2.0,
+          5.15
+        ],
+        [
+          -4.27,
+          -2.0,
+          8.26
+        ],
+        [
+          -2.244458002259613,
+          -2.0,
+          8.26
+        ],
+        [
+          -2.244458002259613,
+          -6.430000038146972,
+          8.26
+        ],
+        [
+          -2.244458002259613,
+          -6.430000038146972,
+          4.0500002
+        ]
+      ],
+      "startSymbolId": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b203",
+      "endSymbolId": "28616166-fb8f-4cf2-a96a-5b51eba8e473",
+      "routing": "manhattan"
+    },
+    {
+      "id": "run-gpo1-gpo2",
+      "circuitId": "ckt-f2-power",
+      "waypoints": [
+        [
+          -2.244458002259613,
+          -6.430000038146972,
+          4.0500002
+        ],
+        [
+          -2.244458002259613,
+          -6.430000038146972,
+          8.26
+        ],
+        [
+          2.37,
+          -6.430000038146972,
+          8.26
+        ],
+        [
+          2.37,
+          -3.2,
+          8.26
+        ],
+        [
+          2.37,
+          -3.2,
+          4.05
+        ]
+      ],
+      "startSymbolId": "28616166-fb8f-4cf2-a96a-5b51eba8e473",
+      "endSymbolId": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b202",
+      "routing": "manhattan"
+    },
+    {
+      "id": "run-sw-light",
+      "circuitId": "ckt-f2-light",
+      "waypoints": [
+        [
+          -1.7,
+          -6.4,
+          4.85
+        ],
+        [
+          -1.7,
+          -6.4,
+          8.26
+        ],
+        [
+          -2.0,
+          -6.4,
+          8.26
+        ],
+        [
+          -2.0,
+          -4.5,
+          8.26
+        ],
+        [
+          -2.0,
+          -4.5,
+          8.28
+        ]
+      ],
+      "startSymbolId": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b201",
+      "endSymbolId": "7c2e1a90-4b11-4d6e-9f20-51a8c0e4b204",
+      "routing": "manhattan"
+    }
+  ]
+}

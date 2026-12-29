@@ -1,0 +1,42 @@
+{
+  "name": "Demo house",
+  "tagline": "True to scale.",
+  "source": "twofloor.zip",
+  "frames": 3305,
+  "raw_points": 58299178,
+  "voxel_size": 0.05,
+  "min_hits": 12,
+  "occupied_voxels": 2696137,
+  "kept_voxels": 638077,
+  "mesh_vertices": 2304,
+  "mesh_triangles": 1092,
+  "wall_segments": 32,
+  "storeys": [
+    {
+      "index": 1,
+      "floor_z": -0.50000006,
+      "ceiling_z": 2.75,
+      "wall_segments": 24
+    },
+    {
+      "index": 2,
+      "floor_z": 3.7500002,
+      "ceiling_z": 8.3,
+      "wall_segments": 8
+    }
+  ],
+  "cloud_points": 159520,
+  "bounds_min": [
+    -9.81,
+    -12.860001,
+    -0.5400001
+  ],
+  "bounds_max": [
+    8.675,
+    5.775,
+    8.34
+  ],
+  "seconds": 2.4675004,
+  "mesh": "mesh.glb",
+  "cloud": "cloud.bin"
+}

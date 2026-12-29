@@ -1,0 +1,540 @@
+{
+  "id": "veraula-sparky-library",
+  "title": "Australian Sparky Electrical Symbol Library",
+  "revision": "A",
+  "scale": "1:50",
+  "standards": [
+    "AS/NZS 1102.111:1997 Graphical symbols for electrotechnical documentation — Architectural and topographical installation plans and diagrams",
+    "IEC 60617 Graphical symbols for diagrams"
+  ],
+  "notes": "Plan marks follow AS/NZS 1102.111 / IEC 60617-11 where a designation exists. Marks labelled convention are Australian residential trade practice, not a numbered standard symbol. Mounting heights are placement conventions for review, not Wiring Rules mandates. The drawing legend still governs a job.",
+  "categories": [
+    { "id": "power", "name": "Power & GPOs", "index": "01" },
+    { "id": "switches", "name": "Switches & Controls", "index": "02" },
+    { "id": "lighting", "name": "Lighting", "index": "03" },
+    { "id": "switchboard", "name": "Switchboard & Protection", "index": "04" },
+    { "id": "safety", "name": "Safety & Comms", "index": "05" }
+  ],
+  "symbols": [
+    {
+      "id": "gpo-single",
+      "category": "power",
+      "name": "Single GPO",
+      "icon": "sym-gpo-single",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-13-06",
+        "iecId": "S00462",
+        "designation": "Socket outlet (power) with single-pole switch"
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M16 34a8 8 0 0 1 16 0\"/><path d=\"M24 26V12\"/><path d=\"M20.5 18.5 27.5 14\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL placement convention",
+        "circuit": "Power final subcircuit, 30 mA RCD"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.12, 0.07, 0.018], "label": "GPO" }
+    },
+    {
+      "id": "gpo-double",
+      "category": "power",
+      "name": "Double GPO",
+      "icon": "sym-gpo-double",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-13-03",
+        "iecId": "S00459",
+        "designation": "Multiple socket outlet (power), Form 2"
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M14 34a10 10 0 0 1 20 0\"/><path d=\"M18 34a6 6 0 0 1 12 0\"/><path d=\"M24 24V12\"/><path d=\"M20.5 18.5 27.5 14\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL placement convention",
+        "circuit": "Power final subcircuit, 30 mA RCD"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.16, 0.07, 0.018], "label": "DGPO" }
+    },
+    {
+      "id": "gpo-weatherproof",
+      "category": "power",
+      "name": "Weatherproof GPO (IP54)",
+      "icon": "sym-gpo-weatherproof",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: socket outlet marked WP, IP54 in the notes",
+        "base": "IEC 60617 11-13-01 socket outlet (power)"
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M16 34a8 8 0 0 1 16 0\"/><path d=\"M24 26V12\"/><rect x=\"29.2\" y=\"10.4\" width=\"11.2\" height=\"7.2\"/><text x=\"34.8\" y=\"15.8\" text-anchor=\"middle\" font-size=\"5.2\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">WP</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL exterior / wet-area convention; confirm IP rating on site",
+        "circuit": "Power final subcircuit, 30 mA RCD; weatherproof enclosure"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.13, 0.09, 0.028], "label": "WP" }
+    },
+    {
+      "id": "outlet-dedicated",
+      "category": "power",
+      "name": "Dedicated Appliance Outlet",
+      "icon": "sym-outlet-dedicated",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: dedicated outlet noted OV / HP / AC beside the socket mark",
+        "base": "IEC 60617 11-13-01 socket outlet (power)"
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M16 34a8 8 0 0 1 16 0\"/><path d=\"M24 26V14\"/><text x=\"24\" y=\"12.2\" text-anchor=\"middle\" font-size=\"5.4\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">OV</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "Height follows the appliance: oven/cooktop as scheduled; AC isolator within reach of the outdoor unit",
+        "circuit": "Dedicated final subcircuit for oven, cooktop, or air conditioner"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.12, 0.08, 0.02], "label": "DED" }
+    },
+    {
+      "id": "gpo-usb",
+      "category": "power",
+      "name": "USB GPO",
+      "icon": "sym-gpo-usb",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: GPO with USB charging, marked USB",
+        "base": "IEC 60617 11-13-06 switched socket outlet"
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M16 34a8 8 0 0 1 16 0\"/><path d=\"M24 26V12\"/><path d=\"M20.5 18.5 27.5 14\"/><text x=\"35.6\" y=\"16.4\" text-anchor=\"middle\" font-size=\"4.6\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">USB</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL placement convention; bench GPOs follow joinery",
+        "circuit": "Power final subcircuit, 30 mA RCD"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.16, 0.07, 0.018], "label": "USB" }
+    },
+    {
+      "id": "switch-1way",
+      "category": "switches",
+      "name": "1-Way Light Switch",
+      "icon": "sym-switch-1way",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-14-01",
+        "iecId": "S00466",
+        "designation": "On/Off switch, general symbol for installation diagrams"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "1100 mm AFFL placement convention, latch side of the door",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.11, 0.016], "label": "S" }
+    },
+    {
+      "id": "switch-2way",
+      "category": "switches",
+      "name": "2-Way Light Switch",
+      "icon": "sym-switch-2way",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-14-06",
+        "iecId": "S00471",
+        "designation": "Two-way single pole switch"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/><path d=\"M31.2 16.4 36.4 18.8\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "1100 mm AFFL placement convention; drawn as one of a pair",
+        "circuit": "Lighting final subcircuit, two-way strapping"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.11, 0.016], "label": "S2" }
+    },
+    {
+      "id": "switch-intermediate",
+      "category": "switches",
+      "name": "Intermediate Switch",
+      "icon": "sym-switch-intermediate",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian plan convention: two-way switch mark with extra ticks for a third control point. IEC 60617-11 lists the two-way switch as 11-14-06; an intermediate-switch number was not confirmed in the IEC 60617 snapshot used here.",
+        "base": "IEC 60617 11-14-06 two-way single pole switch"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/><path d=\"M31.2 16.4 36.4 18.8\"/><path d=\"M28.4 13.6 30.6 8.8\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "1100 mm AFFL placement convention; used between a pair of 2-way switches",
+        "circuit": "Lighting final subcircuit, intermediate strapping"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.11, 0.016], "label": "SI" }
+    },
+    {
+      "id": "switch-dimmer",
+      "category": "switches",
+      "name": "Dimmer Switch",
+      "icon": "sym-switch-dimmer",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-14-08",
+        "iecId": "S00473",
+        "designation": "Dimmer"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/><path d=\"M28.2 20.2 34.8 20.2 34.8 13.6Z\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "1100 mm AFFL placement convention; confirm the load is dimmable",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.11, 0.016], "label": "DIM" }
+    },
+    {
+      "id": "fan-speed",
+      "category": "switches",
+      "name": "Fan Speed Controller",
+      "icon": "sym-fan-speed",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: fan speed controller, often a rotary or labelled FS control",
+        "base": "IEC 60617 11-14-08 dimmer; IEC 60617 S01421 fan"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/><circle cx=\"33.4\" cy=\"28.6\" r=\"5\"/><path d=\"M33.4 25.4v3.2l2.4 1.4\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "1100 mm AFFL placement convention, with the light switches",
+        "circuit": "Fan / lighting circuit as scheduled"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.11, 0.016], "label": "FS" }
+    },
+    {
+      "id": "switch-isolator",
+      "category": "switches",
+      "name": "Isolation Switch",
+      "icon": "sym-switch-isolator",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-14-04",
+        "iecId": "S00469",
+        "designation": "Two pole switch"
+      },
+      "svg": "<circle cx=\"18\" cy=\"30\" r=\"5.2\"/><path d=\"M21.8 26.4 34.6 13.2\"/><path d=\"M26.4 22.6 28.8 25\"/><path d=\"M29.6 19.4 32 21.8\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1100,
+        "heightNote": "Within reach of the fixed appliance; 1100 mm AFFL is a common indoor convention",
+        "circuit": "Appliance isolation, both active and neutral where required"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.08, 0.12, 0.02], "label": "ISO" }
+    },
+    {
+      "id": "light-downlight",
+      "category": "lighting",
+      "name": "Ceiling Downlight (LED)",
+      "icon": "sym-light-downlight",
+      "standard": {
+        "kind": "standard",
+        "ref": "IEC 60617 08-10-01",
+        "iecId": "S00965",
+        "designation": "Lamp, general symbol. DL annotation is a plan convention. Older 11-15-03 ceiling-luminaire mark was replaced in the IEC 60617 database."
+      },
+      "svg": "<circle cx=\"24\" cy=\"24\" r=\"9.2\"/><path d=\"M18.2 18.2 29.8 29.8\"/><path d=\"M29.8 18.2 18.2 29.8\"/><text x=\"36.8\" y=\"14.4\" text-anchor=\"middle\" font-size=\"5\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">DL</text>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Ceiling mounted; IC rating and insulation clearance in the notes",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "disc", "mount": "ceiling", "size": [0.09, 0.09, 0.02], "label": "DL" }
+    },
+    {
+      "id": "light-batten",
+      "category": "lighting",
+      "name": "Batten / Surface Light",
+      "icon": "sym-light-batten",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-15-04",
+        "iecId": "S00484",
+        "designation": "Luminaire, general symbol; Fluorescent lamp, general symbol"
+      },
+      "svg": "<path d=\"M10 24h28\"/><path d=\"M10 20.4v7.2\"/><path d=\"M38 20.4v7.2\"/>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Surface mounted to ceiling or wall as scheduled",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "bar", "mount": "ceiling", "size": [0.36, 0.06, 0.03], "label": "BAT" }
+    },
+    {
+      "id": "light-pendant",
+      "category": "lighting",
+      "name": "Pendant Light",
+      "icon": "sym-light-pendant",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: pendant drawn from the lighting-outlet or lamp mark, often noted P",
+        "base": "IEC 60617 11-15-01 lighting outlet position; 08-10-01 lamp"
+      },
+      "svg": "<path d=\"M24 8v8\"/><path d=\"M16 16h16\"/><path d=\"M18.4 16c0 7.2 2.4 12.4 5.6 12.4S29.6 23.2 29.6 16\"/><path d=\"M20.4 32.4h7.2\"/>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Ceiling rose; drop length in the luminaire schedule",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "pendant", "mount": "ceiling", "size": [0.08, 0.08, 0.22], "label": "P" }
+    },
+    {
+      "id": "light-sconce",
+      "category": "lighting",
+      "name": "Wall Sconce",
+      "icon": "sym-light-sconce",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-15-02",
+        "iecId": "S00482",
+        "designation": "Lighting outlet on wall"
+      },
+      "svg": "<path d=\"M10 12v24\"/><path d=\"M10 24h10\"/><circle cx=\"28\" cy=\"24\" r=\"7.2\"/><path d=\"M23.4 19.4 32.6 28.6\"/><path d=\"M32.6 19.4 23.4 28.6\"/>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1800,
+        "heightNote": "1800 mm AFFL placement convention unless the interior elevation says otherwise",
+        "circuit": "Lighting final subcircuit"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.08, 0.14, 0.04], "label": "WL" }
+    },
+    {
+      "id": "light-exhaust-ixl",
+      "category": "lighting",
+      "name": "Exhaust Fan + Light (IXL)",
+      "icon": "sym-light-exhaust-ixl",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: bathroom heat-lamp / exhaust unit marked IXL, combining fan and lamp",
+        "base": "IEC 60617 S01421 Fan; 08-10-01 lamp"
+      },
+      "svg": "<rect x=\"10\" y=\"14\" width=\"28\" height=\"20\"/><circle cx=\"19.2\" cy=\"24\" r=\"4.4\"/><circle cx=\"28.8\" cy=\"24\" r=\"4.4\"/><path d=\"M19.2 24h9.6\"/><path d=\"M16.4 18.2 22 29.8\"/>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Ceiling mounted in the wet area; switch outside the restricted zone",
+        "circuit": "Lighting / exhaust circuit as scheduled; 30 mA RCD"
+      },
+      "marker3d": { "shape": "box", "mount": "ceiling", "size": [0.28, 0.28, 0.08], "label": "IXL" }
+    },
+    {
+      "id": "light-flood-sensor",
+      "category": "lighting",
+      "name": "Exterior Floodlight / Sensor Light",
+      "icon": "sym-light-flood-sensor",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-15-09",
+        "iecId": "S00489",
+        "designation": "Flood light. PIR / sensor annotation is a plan convention."
+      },
+      "svg": "<path d=\"M16 14h8v20h-8z\"/><path d=\"M24 18 36 12\"/><path d=\"M24 30 36 36\"/><path d=\"M24 24h12\"/><text x=\"38.4\" y=\"16\" font-size=\"4.8\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">PIR</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 2400,
+        "heightNote": "About 2400 mm AFFL or under the eave, aimed as scheduled",
+        "circuit": "Lighting final subcircuit; weatherproof fitting"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.16, 0.1, 0.08], "label": "FL" }
+    },
+    {
+      "id": "board-msb",
+      "category": "switchboard",
+      "name": "Main Switchboard (MSB)",
+      "icon": "sym-board-msb",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-12-07",
+        "iecId": "S00456",
+        "designation": "Distribution centre"
+      },
+      "svg": "<rect x=\"12\" y=\"18\" width=\"24\" height=\"14\"/><path d=\"M16 18V10\"/><path d=\"M21 18V10\"/><path d=\"M27 18V10\"/><path d=\"M32 18V10\"/><path d=\"M24 32v6\"/><text x=\"24\" y=\"27.4\" text-anchor=\"middle\" font-size=\"5\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">MSB</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1400,
+        "heightNote": "Board centre about 1400 mm AFFL convention; switches remain accessible",
+        "circuit": "Point of distribution for the installation"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.4, 0.55, 0.12], "label": "MSB" }
+    },
+    {
+      "id": "board-db",
+      "category": "switchboard",
+      "name": "Sub-Board (DB)",
+      "icon": "sym-board-db",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: sub-board drawn as the distribution-centre mark labelled DB. A distinct numbered sub-board symbol was not confirmed separately from IEC 60617 11-12-07.",
+        "base": "IEC 60617 11-12-07 distribution centre"
+      },
+      "svg": "<rect x=\"12\" y=\"18\" width=\"24\" height=\"14\"/><path d=\"M12 25h24\"/><path d=\"M16 18V12\"/><path d=\"M24 18V12\"/><path d=\"M32 18V12\"/><path d=\"M24 32v6\"/><text x=\"24\" y=\"23.2\" text-anchor=\"middle\" font-size=\"4.6\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">DB</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1400,
+        "heightNote": "Board centre about 1400 mm AFFL convention",
+        "circuit": "Sub-main from the MSB"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.32, 0.42, 0.1], "label": "DB" }
+    },
+    {
+      "id": "protect-rcd",
+      "category": "switchboard",
+      "name": "RCD / Safety Switch",
+      "icon": "sym-protect-rcd",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: RCD / safety switch shown on the board or schedule, marked RCD. No distinct IEC 60617 installation-plan symbol was confirmed. 30 mA RCD protection is an AS/NZS 3000 requirement, not a plan-symbol number.",
+        "base": "Shown with the switchboard / distribution centre"
+      },
+      "svg": "<rect x=\"14\" y=\"12\" width=\"20\" height=\"24\"/><path d=\"M18 20h12\"/><path d=\"M18 28h12\"/><circle cx=\"24\" cy=\"24\" r=\"3.2\"/><text x=\"24\" y=\"41.2\" text-anchor=\"middle\" font-size=\"4.8\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">RCD</text>",
+      "placement": {
+        "mount": "equipment",
+        "heightMm": 1400,
+        "heightNote": "Mounted in the switchboard; test button accessible",
+        "circuit": "Protects final subcircuits; residential 30 mA"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.08, 0.12, 0.04], "label": "RCD" }
+    },
+    {
+      "id": "protect-mcb",
+      "category": "switchboard",
+      "name": "Circuit Breaker (MCB/RCBO)",
+      "icon": "sym-protect-mcb",
+      "standard": {
+        "kind": "standard",
+        "ref": "IEC 60617 07-13-05",
+        "iecId": "S00287",
+        "designation": "Circuit breaker. This is a circuit-diagram mark; on a plan the device sits in the switchboard schedule."
+      },
+      "svg": "<path d=\"M24 8v10\"/><path d=\"M24 18 32 30\"/><path d=\"M24 30v10\"/><path d=\"M20 34h8\"/>",
+      "placement": {
+        "mount": "equipment",
+        "heightMm": 1400,
+        "heightNote": "Mounted in the switchboard",
+        "circuit": "Final subcircuit protective device; RCBO where combined RCD/MCB is used"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.04, 0.1, 0.04], "label": "MCB" }
+    },
+    {
+      "id": "meter-smart-nbn",
+      "category": "switchboard",
+      "name": "Smart Meter / NBN NTD",
+      "icon": "sym-meter-smart-nbn",
+      "standard": {
+        "kind": "standard",
+        "ref": "IEC 60617 08-04-03",
+        "iecId": "S00933",
+        "designation": "Watt-hour meter. NBN NTD beside the meter is an Australian communications convention."
+      },
+      "svg": "<rect x=\"8\" y=\"12\" width=\"18\" height=\"24\"/><text x=\"17\" y=\"26.4\" text-anchor=\"middle\" font-size=\"5.2\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">Wh</text><rect x=\"28\" y=\"16\" width=\"12\" height=\"16\"/><text x=\"34\" y=\"26.2\" text-anchor=\"middle\" font-size=\"4.2\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">NTD</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 1500,
+        "heightNote": "Meter panel about 1500 mm AFFL convention; NTD indoors near the first socket or as the carrier requires",
+        "circuit": "Metering and NBN network termination; NTD needs a nearby GPO"
+      },
+      "marker3d": { "shape": "box", "mount": "wall", "size": [0.28, 0.38, 0.1], "label": "MTR" }
+    },
+    {
+      "id": "alarm-smoke",
+      "category": "safety",
+      "name": "Hardwired Smoke Alarm",
+      "icon": "sym-alarm-smoke",
+      "standard": {
+        "kind": "convention",
+        "ref": "convention",
+        "designation": "Australian trade convention: S in a circle. Device requirements sit with AS 3786 and the NCC, not a numbered AS/NZS 1102 plan symbol confirmed here.",
+        "base": "Plan legend mark"
+      },
+      "svg": "<circle cx=\"24\" cy=\"24\" r=\"11\"/><text x=\"24\" y=\"27.4\" text-anchor=\"middle\" font-size=\"12\" font-family=\"Inter, sans-serif\" fill=\"#3f3b36\" stroke=\"none\">S</text>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Ceiling mounted, 240 V interconnected with battery backup; keep clear of dead air at corners",
+        "circuit": "Dedicated smoke-alarm circuit, interconnected"
+      },
+      "marker3d": { "shape": "disc", "mount": "ceiling", "size": [0.12, 0.12, 0.03], "label": "SA" }
+    },
+    {
+      "id": "data-rj45",
+      "category": "safety",
+      "name": "Data Point (RJ45)",
+      "icon": "sym-data-rj45",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-13-09",
+        "iecId": "S00465",
+        "designation": "Socket outlet (telecommunications), general symbol. D / RJ45 annotation is a plan convention."
+      },
+      "svg": "<path d=\"M8 34h32\"/><path d=\"M16 34a8 8 0 0 1 16 0\"/><path d=\"M24 26V14\"/><text x=\"35.4\" y=\"16.2\" text-anchor=\"middle\" font-size=\"5.2\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">D</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL placement convention, often beside a GPO",
+        "circuit": "Registered cabling; not a power circuit"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.07, 0.016], "label": "RJ45" }
+    },
+    {
+      "id": "tv-coax",
+      "category": "safety",
+      "name": "TV / Coax Point",
+      "icon": "sym-tv-coax",
+      "standard": {
+        "kind": "standard",
+        "ref": "AS/NZS 1102.111 / IEC 60617 11-08-02",
+        "iecId": "S00438",
+        "designation": "System outlet. TV annotation is a plan convention."
+      },
+      "svg": "<circle cx=\"22\" cy=\"24\" r=\"8\"/><path d=\"M22 16V8\"/><path d=\"M22 32v8\"/><path d=\"M14 24H8\"/><text x=\"36.2\" y=\"18\" text-anchor=\"middle\" font-size=\"5\" font-family=\"JetBrains Mono, ui-monospace, monospace\" fill=\"#3f3b36\" stroke=\"none\">TV</text>",
+      "placement": {
+        "mount": "wall",
+        "heightMm": 300,
+        "heightNote": "300 mm AFFL, or at TV height if the elevation shows a wall-mounted screen",
+        "circuit": "Antenna / pay-TV coax; GPO nearby for the set"
+      },
+      "marker3d": { "shape": "plate", "mount": "wall", "size": [0.07, 0.07, 0.016], "label": "TV" }
+    },
+    {
+      "id": "fan-sweep",
+      "category": "safety",
+      "name": "Ceiling Sweep Fan",
+      "icon": "sym-fan-sweep",
+      "standard": {
+        "kind": "standard",
+        "ref": "IEC 60617 S01421",
+        "iecId": "S01421",
+        "designation": "Fan. Replaced the earlier installation-plan fan mark S00494."
+      },
+      "svg": "<rect x=\"14\" y=\"14\" width=\"20\" height=\"20\"/><circle cx=\"20.4\" cy=\"24\" r=\"4.2\"/><circle cx=\"27.6\" cy=\"24\" r=\"4.2\"/><path d=\"M24 8v6\"/><path d=\"M18 40h12\"/>",
+      "placement": {
+        "mount": "ceiling",
+        "heightMm": null,
+        "heightNote": "Ceiling mounted; controller on the wall at switch height",
+        "circuit": "Fan circuit, often with the lighting"
+      },
+      "marker3d": { "shape": "fan", "mount": "ceiling", "size": [0.42, 0.42, 0.08], "label": "FAN" }
+    }
+  ]
+}
